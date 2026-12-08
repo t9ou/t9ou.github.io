@@ -1,8 +1,4 @@
 .navbar {
     position: relative;
-    background: rgba(255, 0, 0, 0.5);
-}
-
-.navbar ul {
-    list-style-type: none;
+    padding: 15px 20px;
 }
