@@ -34,3 +34,22 @@
     text-emphasis-color: transparent;
     -webkit-text-fill-color: transparent;
 }
+
+.navigation ul {
+    position: relative;
+    height: 70px;
+    left: 810px;
+}
+
+.navigation li {
+    display: inline-block;
+    margin-left: 5px;
+    width: 90px;
+    height: 40px;
+    padding-top: 25px;
+    font-weight: bold;
+    list-style: none;
+    text-align: center;
+    text-transform: uppercase;
+}
+    
