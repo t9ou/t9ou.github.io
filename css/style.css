@@ -1,134 +1,170 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --dark: #14251d;
+    --green: #263f31;
+    --gold: #c5a66b;
+    --cream: #f5f1e8;
+    --text: #e9e5d9;
+    --muted: #c4c8bd;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background: #e8efd9;
-    color: #30452b;
-    line-height: 1.8;
-    padding: 35px 20px;
-    background-image: linear-gradient(135deg, #e8efd9, #cbdcb8);
+html {
+    scroll-behavior: smooth;
 }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(ellipse at top, #304a38 0%, transparent 55%),
+        linear-gradient(145deg, #101c16, #1d3024 55%, #101c16);
+    color: var(--text);
+    max-width: 1050px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 55px 65px;
+    border: 1px solid rgba(197, 166, 107, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+    line-height: 1.8;
+}
+
+/* FŐCÍM */
 
 h1 {
-    max-width: 1000px;
-    margin: 0 auto 30px;
-    padding: 65px 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    color: var(--gold);
     text-align: center;
-    color: #fff8df;
-    font-size: 42px;
-    background: linear-gradient(135deg, #173f28, #477b3d, #789c4d);
-    border-radius: 25px;
-    box-shadow: 0 12px 25px rgba(30, 65, 35, 0.25);
-    border-bottom: 8px solid #b2a16a;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(197, 166, 107, 0.4);
 }
+
+/* ALCÍMEK */
 
 h2 {
-    max-width: 850px;
-    margin: 40px auto 15px;
-    padding: 12px 20px;
-    color: #315d32;
-    font-size: 25px;
-    border-left: 7px solid #7d9d43;
-    background: rgba(255, 255, 255, 0.5);
-    border-radius: 0 12px 12px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-top: 55px;
+    margin-bottom: 20px;
 }
+
+/* BEKEZDÉSEK */
 
 p {
-    max-width: 850px;
-    margin: 18px auto;
-    padding: 25px;
-    background: #fffdf2;
-    border-radius: 18px;
-    box-shadow: 0 5px 15px rgba(50, 70, 35, 0.08);
-    font-size: 17px;
+    color: var(--text);
+    font-size: 1.05rem;
+    margin-bottom: 22px;
 }
 
+/* LISTÁK */
+
 ul, ol {
-    max-width: 850px;
-    margin: 18px auto;
-    padding: 25px 55px;
-    background: #fffdf2;
-    border-radius: 18px;
-    box-shadow: 0 5px 15px rgba(50, 70, 35, 0.08);
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(197, 166, 107, 0.2);
+    border-radius: 12px;
+    padding: 25px 35px 25px 55px;
+    margin: 20px 0 30px;
 }
 
 li {
     padding: 6px 0;
+    color: var(--text);
 }
 
 li::marker {
-    color: #63883c;
-    font-weight: bold;
+    color: var(--gold);
 }
+
+/* KÉPGALÉRIA */
+
+.teknosok {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.teknosok img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 13px;
+    border: 1px solid rgba(197, 166, 107, 0.4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.teknosok img:first-child {
+    grid-column: span 2;
+    height: 400px;
+}
+
+.teknosok img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* KIEMELT SZÖVEG */
 
 strong {
-    display: block;
-    max-width: 850px;
-    margin: 35px auto;
-    padding: 25px;
-    text-align: center;
-    color: #fff8df;
-    background: linear-gradient(135deg, #315c32, #527d3e);
-    border-radius: 18px;
-    font-size: 21px;
-    box-shadow: 0 8px 18px rgba(40, 75, 35, 0.2);
+    color: var(--gold);
+    font-weight: 700;
 }
+
+/* ELVÁLASZTÓ */
 
 hr {
-    max-width: 850px;
-    margin: 40px auto;
     border: none;
-    border-top: 3px dashed #8ca66b;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--gold),
+        transparent
+    );
+    margin: 50px 0;
 }
 
-hr + p {
-    background: #d3e4bd;
-    color: #254c2d;
-    border: 2px solid #91ad70;
-    text-align: center;
-    font-size: 21px;
-    font-weight: bold;
-}
+/* MOBILNÉZET */
 
-img {
-    display: block;
-    width: 90%;
-    max-width: 750px;
-    height: auto;
-    margin: 35px auto;
-    border: 9px solid #fffdf2;
-    border-radius: 25px;
-    box-shadow: 0 12px 25px rgba(30, 60, 30, 0.25);
-    transition: transform 0.3s ease;
-}
-
-img:hover {
-    transform: scale(1.02);
-}
-
-@media (max-width: 600px) {
+@media (max-width: 650px) {
     body {
-        padding: 15px 10px;
+        width: 94%;
+        margin: 20px auto;
+        padding: 30px 20px;
     }
 
     h1 {
-        font-size: 29px;
-        padding: 40px 15px;
+        font-size: 2.2rem;
     }
 
     h2 {
-        font-size: 21px;
+        font-size: 1.5rem;
+        margin-top: 40px;
+    }
+
+    .teknosok {
+        grid-template-columns: 1fr;
+    }
+
+    .teknosok img,
+    .teknosok img:first-child {
+        grid-column: span 1;
+        height: 250px;
     }
 
     ul, ol {
-        padding: 20px 40px;
-    }
-
-    img {
-        width: 100%;
+        padding-left: 40px;
     }
 }
