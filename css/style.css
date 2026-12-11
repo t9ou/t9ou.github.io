@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #e8efd9;
+    color: #30452b;
+    line-height: 1.8;
+    padding: 35px 20px;
+    background-image: linear-gradient(135deg, #e8efd9, #cbdcb8);
+}
+
+h1 {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    padding: 65px 25px;
+    text-align: center;
+    color: #fff8df;
+    font-size: 42px;
+    background: linear-gradient(135deg, #173f28, #477b3d, #789c4d);
+    border-radius: 25px;
+    box-shadow: 0 12px 25px rgba(30, 65, 35, 0.25);
+    border-bottom: 8px solid #b2a16a;
+}
+
+h2 {
+    max-width: 850px;
+    margin: 40px auto 15px;
+    padding: 12px 20px;
+    color: #315d32;
+    font-size: 25px;
+    border-left: 7px solid #7d9d43;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 0 12px 12px 0;
+}
+
+p {
+    max-width: 850px;
+    margin: 18px auto;
+    padding: 25px;
+    background: #fffdf2;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(50, 70, 35, 0.08);
+    font-size: 17px;
+}
+
+ul, ol {
+    max-width: 850px;
+    margin: 18px auto;
+    padding: 25px 55px;
+    background: #fffdf2;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(50, 70, 35, 0.08);
+}
+
+li {
+    padding: 6px 0;
+}
+
+li::marker {
+    color: #63883c;
+    font-weight: bold;
+}
+
+strong {
+    display: block;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+    text-align: center;
+    color: #fff8df;
+    background: linear-gradient(135deg, #315c32, #527d3e);
+    border-radius: 18px;
+    font-size: 21px;
+    box-shadow: 0 8px 18px rgba(40, 75, 35, 0.2);
+}
+
+hr {
+    max-width: 850px;
+    margin: 40px auto;
+    border: none;
+    border-top: 3px dashed #8ca66b;
+}
+
+hr + p {
+    background: #d3e4bd;
+    color: #254c2d;
+    border: 2px solid #91ad70;
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+img {
+    display: block;
+    width: 90%;
+    max-width: 750px;
+    height: auto;
+    margin: 35px auto;
+    border: 9px solid #fffdf2;
+    border-radius: 25px;
+    box-shadow: 0 12px 25px rgba(30, 60, 30, 0.25);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 29px;
+        padding: 40px 15px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    ul, ol {
+        padding: 20px 40px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
