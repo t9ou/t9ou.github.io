@@ -9,75 +9,75 @@
 
 <body>
     <header>
-        <h1>Fedezd fel a világot!</h1>
+        <h1>TechStore</h1>
         <p>
-            Ismerd meg a bolygó legszebb helyeit!
+            A technológia nálunk kezdődik!
         </p>
         <nav class="navigacio">
-            <a href="#kezdőlap">kezdőlap</a>
-            <a href="#úti célok">úti célok</a>
-            <a href="#kapcsolat">kapcsolat</a>
+            <a href="#Kezdőlap">Kezdőlap</a>
+            <a href="#Termékek">Termékek</a>
+            <a href="#Kapcsolat">Kapcsolat</a>
         </nav>
     </header>
-    
+
     <main>
-        <section id="kezdőlap" class="bemutatkozas">
-            <h2>A világ tele van csodákkal</h2>
+        <section id="Kezdőlap" class="bemutatkozas">
+            <h2>Üdvözlünk a TechStore oldalán!</h2>
             <p>
-                Fedezz fel különleges városokat, lenyűgöző tájakat és felejthetetlen élményeket!
+                Fedezd fel a legújabb technológiai eszközöket egy helyen!
             </p>
         </section>
-        
-        <section id="úti célok" class="nepszeruuticelok">
-            <h2>Hová utaznál?</h2>
-            <article class="parizs">
-                <h3>Párizs</h3>
+        <section id="Termékek" class="termekek">
+            <article>
+                <h3>Gamer laptop</h3>
                 <p>
-                    A szerelem és a fények városa.
+                    Erős teljesítmény játékhoz és munkához.
                 </p>
+                <strong>399 990 Ft</strong>
             </article>
-            
-            <article class="tokio">
-                <h3>Tokió</h3>
+            <article>
+                <h3>Vezeték nélküli fejhallgató</h3>
                 <p>
-                    A modern technológia és az ősi hagyományok találkozása.
+                    Kiváló hangzás és kényelmes viselet.
                 </p>
+                <strong>29 990 Ft</strong>
             </article>
-            
-            <article class="roma">
-                <h3>Róma</h3>
+            <article>
+                <h3>Mechanikus billentyűzet</h3>
                 <p>
-                    A történelem és a kultúra különleges városa.
+                    Precíz gépelés és modern kialakítás.
                 </p>
+                <strong>18 990 Ft</strong>
             </article>
         </section>
-        
         <aside>
-            <h3>Tipp az utazóknak</h3>
+            <h3>Heti ajánlat!</h3>
             <p>
-                Mindig tájékozódj az időjárásról és a helyi szokásokról indulás előtt!
+                Vásárolj most, és használd ki az aktuális kedvezményeket!
             </p>
         </aside>
-        
-        <section id="kapcsolat" class="kapcsolat1">
+        <section id="Kapcsolat" class="kapcsolat">
+            <h2>Lépj kapcsolatba velünk!</h2>
             <form>
                 <fieldset>
-                    <legend>Kapcsolatfelvétel</legend>
-                    <label>neved</label>
-                    <input type="text">
-                    <label>Email cimed</label>
-                    <input type="email">
-                    <label>Üzeneted</label>
-                    <textarea></textarea>
+                    <legend>Kapcsolati adatok</legend>
+
+                    <label for="nev">Neved</label>
+                    <input type="text" id="nev" required placeholder="ird ide a neved">
+
+                    <label for="email">Email cimed</label>
+                    <input type="email" id="email" required placeholder="ird ide az emailod">
+
+                    <label for="uzenet">uzeneted:</label>
+                    <textarea id="uzenet" required placeholder="ird ide az uzeneted"></textarea>
                     <button>Üzenet küldése</button>
                 </fieldset>
             </form>
         </section>
     </main>
-    
     <footer>
         <p>
-            Fedezd fel a világot! © 2026
+            © 2026 TechStore – Minden jog fenntartva.
         </p>
     </footer>
 </body>
